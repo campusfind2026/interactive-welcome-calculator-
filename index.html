@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Welcome Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Welcome Section -->
+        <section id="welcome-section" class="screen">
+            <h1>Welcome to Your Space</h1>
+            <p>A little journey through time and numbers!</p>
+
+            <input type="text" id="userName" placeholder="Enter your name">
+
+            <input type="date" id="dob">
+
+            <button id="startBtn">Get Started</button>
+            <p id="errorMessage"></p>
+        </section>
+
+        <!-- Countdown Section -->
+        <section id="countdown-section" class="screen hidden">
+            <h1 id="countdown">3</h1>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard-section" class="screen hidden">
+            <h1 id="welcomeMessage"></h1>
+            <p>Welcome to your personal dashboard!</p>
+
+            <div class="age-box">
+                <h2>Your Life Counter</h2>
+                <div id="ageCounter">
+                    <div>Years: <span id="years">0</span></div>
+                    <div>Days: <span id="days">0</span></div>
+                    <div>Hours: <span id="hours">0</span></div>
+                    <div>Minutes: <span id="minutes">0</span></div>
+                    <div>Seconds: <span id="seconds">0</span></div>
+                </div>
+            </div>
+
+            <button id="calculatorBtn">Open Calculator</button>
+        </section>
+
+        <!-- Calculator Section -->
+        <section id="calculator-section" class="screen hidden">
+            <h1>My Calculator</h1>
+
+            <input type="number" id="num1" placeholder="Enter first number">
+            <input type="number" id="num2" placeholder="Enter second number">
+
+            <div class="calculator-buttons">
+                <button data-operation="add">+</button>
+                <button data-operation="subtract">−</button>
+                <button data-operation="multiply">×</button>
+                <button data-operation="divide">÷</button>
+            </div>
+
+            <h2 id="result">Result: 0</h2>
+
+            <button id="backBtn">Back to Dashboard</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

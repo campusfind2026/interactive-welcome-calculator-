@@ -1,0 +1,192 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1b4b, #6d28d9, #a78bfa);
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+    animation: appear 1s ease;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 25px;
+    color: #e9d5ff;
+}
+
+/* INPUT FIELDS */
+input {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #312e81;
+}
+
+/* BUTTONS */
+button {
+    padding: 13px 25px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 12px;
+    background: #c084fc;
+    color: #1e1b4b;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #e9d5ff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* SCREEN SETTINGS */
+.screen {
+    width: 100%;
+    animation: slideIn 0.6s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+/* COUNTDOWN */
+#countdown {
+    font-size: 100px;
+    color: #f5d0fe;
+    animation: pulse 1s infinite;
+}
+
+/* AGE COUNTER */
+.age-box {
+    margin: 30px 0;
+    padding: 25px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+#ageCounter {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+#ageCounter div {
+    padding: 15px 5px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    font-size: 16px;
+}
+
+#ageCounter span {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    color: #f5d0fe;
+    margin-top: 5px;
+}
+
+/* CALCULATOR */
+.calculator-buttons {
+    margin: 20px 0;
+}
+
+.calculator-buttons button {
+    width: 65px;
+    height: 55px;
+    font-size: 24px;
+}
+
+/* ERROR MESSAGE */
+#errorMessage {
+    color: #fecaca;
+    margin-top: 15px;
+}
+
+/* ANIMATIONS */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: 0.7;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 500px) {
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    #ageCounter {
+        grid-template-columns: 1fr;
+    }
+}
